@@ -14,7 +14,7 @@ BCS-TEAM
  pkg install git -y
  pkg install python -y
  rm -rf SmsBombing
- git clone https://github.com/TEAMBCS/SmsBombing
+ git clone https://github.com/bcf79/SmsBombing.git
  cd SmsBombing
  chmod +x *
  pip install -r bomb.txt
