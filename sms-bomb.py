@@ -2,7 +2,7 @@
 # Obfuscated BY : SM IMRAN
 # TEAM : BANGLADESH CYBER FORCE 79
 # PYTHON VERSION : 3.11
-# GITHUB : https://github.com/BLACK-ZER-0
+# GITHUB : https://github.com/bcf79
 
 #__________________| MAIN MENU  |__________________#
 import base64, marshal, builtins
